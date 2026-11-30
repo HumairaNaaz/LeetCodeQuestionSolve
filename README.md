@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1254-number-of-closed-islands](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1436-destination-city](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1436-destination-city/) | Easy |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
@@ -147,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1096-brace-expansion-ii](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1436-destination-city](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1436-destination-city/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1496-path-crossing](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1496-path-crossing/) | Easy |
@@ -841,4 +843,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
