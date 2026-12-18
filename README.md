@@ -840,6 +840,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1251-average-selling-price](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1251-average-selling-price/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1527-patients-with-a-condition/) | Easy |
+| [1667-fix-names-in-a-table](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [3475-dna-pattern-recognition](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3475-dna-pattern-recognition/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
