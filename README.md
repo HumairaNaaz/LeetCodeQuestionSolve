@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0414-third-maximum-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0455-assign-cookies](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0455-assign-cookies/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0496-next-greater-element-i/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0566-reshape-the-matrix/) | Easy |
@@ -241,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0202-happy-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0344-reverse-string/) | Easy |
 | [0392-is-subsequence](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0392-is-subsequence/) | Easy |
+| [0455-assign-cookies](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0455-assign-cookies/) | Easy |
 | [0763-partition-labels](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0763-partition-labels/) | Medium |
 | [0838-push-dominoes](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0838-push-dominoes/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -363,6 +365,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0389-find-the-difference/) | Easy |
 | [0414-third-maximum-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0414-third-maximum-number/) | Easy |
+| [0455-assign-cookies](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0455-assign-cookies/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -471,6 +474,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0409-longest-palindrome](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0409-longest-palindrome/) | Easy |
+| [0455-assign-cookies](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0455-assign-cookies/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0763-partition-labels](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0763-partition-labels/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -840,6 +844,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0455-assign-cookies/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 ## Rolling Hash
 | Problem Name | Difficulty |
