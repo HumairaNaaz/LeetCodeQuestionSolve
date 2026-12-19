@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1882-process-tasks-using-servers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -252,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3403-find-the-lexicographically-largest-string-from-the-box-i/) | Medium |
@@ -310,6 +312,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
