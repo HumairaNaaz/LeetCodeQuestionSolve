@@ -214,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1688-count-of-matches-in-tournament](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2409-count-days-spent-together/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2963-count-the-number-of-good-partitions](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2963-count-the-number-of-good-partitions/) | Hard |
 | [3345-smallest-divisible-digit-product-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3360-stone-removal-game/) | Easy |
@@ -323,6 +324,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2409-count-days-spent-together](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
+| [2864-maximum-odd-binary-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2953-count-complete-substrings](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2953-count-complete-substrings/) | Hard |
@@ -501,6 +503,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2706-buy-two-chocolates](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2706-buy-two-chocolates/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3628-maximum-number-of-subsequences-after-one-inserting](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3628-maximum-number-of-subsequences-after-one-inserting/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
