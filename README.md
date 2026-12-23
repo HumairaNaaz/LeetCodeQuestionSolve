@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
@@ -569,6 +570,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2444-count-subarrays-with-fixed-bounds/) | Hard |
 | [2762-continuous-subarrays](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2762-continuous-subarrays/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -662,6 +664,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1688-count-of-matches-in-tournament](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3360-stone-removal-game/) | Easy |
