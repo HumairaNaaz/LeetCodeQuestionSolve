@@ -121,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -186,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3719-longest-balanced-subarray-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3728-stable-subarrays-with-equal-boundary-and-interior-sum/) | Medium |
 | [3731-find-missing-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Math
 | Problem Name | Difficulty |
@@ -415,6 +417,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3727-maximum-alternating-sum-of-squares](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3731-find-missing-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Dynamic Programming
@@ -674,6 +677,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3360-stone-removal-game](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
