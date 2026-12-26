@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2444-count-subarrays-with-fixed-bounds/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2540-minimum-common-value](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2540-minimum-common-value/) | Easy |
@@ -167,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2540-minimum-common-value](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2540-minimum-common-value/) | Easy |
@@ -266,6 +268,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2540-minimum-common-value](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2540-minimum-common-value/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -405,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2094-finding-3-digit-even-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2706-buy-two-chocolates](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2747-count-zero-request-servers/) | Medium |
