@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2373-largest-local-values-in-a-matrix](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2444-count-subarrays-with-fixed-bounds/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -792,6 +793,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1267-count-servers-that-communicate](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2373-largest-local-values-in-a-matrix](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3665-twisted-mirror-path-count/) | Medium |
