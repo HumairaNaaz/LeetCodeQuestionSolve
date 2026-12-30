@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1624-largest-substring-between-two-equal-characters](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
@@ -335,6 +337,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -601,6 +604,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0992-subarrays-with-k-different-integers](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [3713-longest-balanced-substring-i](https://github.com/HumairaNaaz/LeetCodeQuestionSolve/tree/main/3713-longest-balanced-substring-i/) | Medium |
 ## Prefix Sum
